@@ -7,18 +7,14 @@
 <meta name="description" content="배상경(Sangkyung Bae)의 개인 소개 페이지. 과학기술정책 박사이자 ETRI 글로벌연구협력센터장으로서 R&D 전략, 기술사업화, 조직 내 다양성·형평성 연구 경력을 소개합니다.">
 <style>
   :root {
-    --navy-900: #0a1930;
-    --navy-800: #0f2340;
-    --navy-700: #16305a;
-    --navy-600: #1f3d6e;
-    --navy-500: #2c4f8c;
-    --accent: #4f7cff;
-    --accent-light: #7ca0ff;
-    --text-primary: #e8edf7;
-    --text-secondary: #a9b8d4;
-    --text-muted: #7688aa;
-    --border: rgba(255,255,255,0.2);
-    --card-bg: rgba(255,255,255,0.19);
+    --bg-0: #0a1428;
+    --accent: #2563eb;
+    --accent-light: #60a5fa;
+    --text-primary: #eef4ff;
+    --text-secondary: #b9c8e8;
+    --text-muted: #7e93bd;
+    --border: rgba(255,255,255,0.14);
+    --card-bg: rgba(255,255,255,0.06);
     --max-width: 960px;
   }
 
@@ -28,7 +24,7 @@
 
   body {
     font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans KR", "Pretendard", Roboto, Arial, sans-serif;
-    background: linear-gradient(180deg, var(--navy-900) 0%, #081428 100%);
+    background: var(--bg-0);
     color: var(--text-primary);
     line-height: 1.65;
     -webkit-font-smoothing: antialiased;
@@ -48,8 +44,8 @@
     position: sticky;
     top: 0;
     z-index: 100;
-    background: rgba(10, 25, 48, 0.85);
-    backdrop-filter: blur(10px);
+    background: rgba(10, 20, 40, 0.85);
+    backdrop-filter: blur(12px);
     border-bottom: 1px solid var(--border);
   }
 
@@ -61,10 +57,10 @@
   }
 
   .logo {
-    font-weight: 700;
+    font-weight: 800;
     font-size: 1.05rem;
     letter-spacing: 0.02em;
-    color: var(--text-primary);
+    color: var(--accent-light);
   }
 
   .nav-links {
@@ -76,12 +72,12 @@
   .nav-links a {
     color: var(--text-secondary);
     font-size: 0.92rem;
-    font-weight: 500;
+    font-weight: 600;
     text-decoration: none;
     transition: color 0.2s;
   }
 
-  .nav-links a:hover { color: var(--text-primary); }
+  .nav-links a:hover { color: var(--text-primary); text-decoration: none; }
 
   .nav-toggle {
     display: none;
@@ -109,13 +105,12 @@
   .eyebrow {
     display: inline-block;
     font-size: 0.8rem;
-    font-weight: 600;
+    font-weight: 700;
     letter-spacing: 0.08em;
     text-transform: uppercase;
-    color: var(--accent-light);
-    background: rgba(79, 124, 255, 0.1);
-    border: 1px solid rgba(79, 124, 255, 0.25);
-    padding: 6px 14px;
+    color: #fff;
+    background: var(--accent);
+    padding: 7px 16px;
     border-radius: 999px;
     margin-bottom: 24px;
   }
@@ -163,7 +158,7 @@
     padding: 12px 24px;
     border-radius: 8px;
     font-size: 0.95rem;
-    font-weight: 600;
+    font-weight: 700;
     text-decoration: none;
     transition: all 0.2s;
     border: 1px solid transparent;
@@ -205,7 +200,7 @@
 
   .section-label {
     font-size: 0.8rem;
-    font-weight: 700;
+    font-weight: 800;
     letter-spacing: 0.1em;
     text-transform: uppercase;
     color: var(--accent-light);
@@ -251,18 +246,21 @@
     border: 1px solid var(--border);
     color: var(--text-secondary);
     font-size: 0.85rem;
-    font-weight: 500;
+    font-weight: 600;
     padding: 7px 14px;
-    border-radius: 6px;
+    border-radius: 999px;
+    position: relative;
   }
 
-  /* Experience */
+
+  /* Experience / Education timeline */
   .timeline-item {
     display: grid;
     grid-template-columns: 200px 1fr;
     gap: 32px;
     padding: 28px 0;
     border-top: 1px solid var(--border);
+    position: relative;
   }
 
   .timeline-item:first-child { border-top: none; padding-top: 0; }
@@ -270,8 +268,21 @@
   .timeline-date {
     color: var(--text-muted);
     font-size: 0.9rem;
-    font-weight: 600;
+    font-weight: 700;
     letter-spacing: 0.02em;
+  }
+
+  .timeline-content { position: relative; padding-left: 20px; }
+
+  .timeline-content::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 6px;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: var(--accent);
   }
 
   .timeline-content h3 {
@@ -295,7 +306,7 @@
 
   .timeline-content li { margin-bottom: 4px; }
 
-  /* Projects */
+  /* Research / Projects */
   .project-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
@@ -305,23 +316,28 @@
   .project-card {
     background: var(--card-bg);
     border: 1px solid var(--border);
-    border-radius: 12px;
+    border-radius: 14px;
     padding: 28px;
-    transition: border-color 0.2s, transform 0.2s;
+    transition: border-color 0.2s, transform 0.2s, box-shadow 0.2s;
   }
 
   .project-card:hover {
-    border-color: rgba(79, 124, 255, 0.4);
-    transform: translateY(-2px);
+    border-color: rgba(37, 99, 235, 0.5);
+    transform: translateY(-3px);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
   }
 
   .project-card .project-tag {
-    font-size: 0.75rem;
-    font-weight: 700;
+    display: inline-block;
+    font-size: 0.72rem;
+    font-weight: 800;
     letter-spacing: 0.06em;
     text-transform: uppercase;
-    color: var(--accent-light);
-    margin-bottom: 12px;
+    color: #fff;
+    background: var(--accent);
+    padding: 4px 10px;
+    border-radius: 999px;
+    margin-bottom: 14px;
   }
 
   .project-card h3 {
@@ -346,21 +362,29 @@
   .project-stack span {
     font-size: 0.78rem;
     color: var(--text-muted);
-    background: rgba(255,255,255,0.04);
+    background: rgba(255,255,255,0.05);
     padding: 4px 10px;
     border-radius: 5px;
   }
 
-  .project-link {
-    font-size: 0.88rem;
-    font-weight: 600;
+  .research-activity {
+    margin-top: 32px;
+    color: var(--text-secondary);
+    font-size: 0.95rem;
+    background: var(--card-bg);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 24px 28px;
   }
+
+  .research-activity strong { color: var(--text-primary); }
+  .research-activity p:first-child { margin-bottom: 8px; }
 
   /* Contact */
   .contact-box {
     background: var(--card-bg);
     border: 1px solid var(--border);
-    border-radius: 14px;
+    border-radius: 20px;
     padding: 48px;
     text-align: center;
   }
@@ -382,12 +406,12 @@
     display: flex;
     align-items: center;
     gap: 10px;
-    background: var(--navy-500);
+    background: rgba(37, 99, 235, 0.25);
     border: 1px solid var(--border);
     padding: 12px 20px;
-    border-radius: 8px;
+    border-radius: 999px;
     font-size: 0.92rem;
-    font-weight: 600;
+    font-weight: 700;
     color: var(--text-primary);
   }
 
@@ -411,7 +435,7 @@
       top: 64px;
       left: 0;
       right: 0;
-      background: var(--navy-900);
+      background: var(--bg-0);
       border-bottom: 1px solid var(--border);
       flex-direction: column;
       gap: 0;
@@ -632,8 +656,8 @@
       </div>
     </div>
 
-    <div style="margin-top:32px; color: var(--text-secondary); font-size: 0.95rem;">
-      <p style="margin-bottom:8px;"><strong style="color: var(--text-primary);">학술 활동</strong> · 한국노년학회 편집부 분과위원 (2025–현재)</p>
+    <div class="research-activity">
+      <p><strong>학술 활동</strong> · 한국노년학회 편집부 분과위원 (2025–현재)</p>
       <p>국내외 학술대회 발표 다수 — 한국정책학회 하계학술대회(2021), 한국정보사회학회 하반기 정기학술대회(2020), Gerontological Society of America 75th Annual Scientific Meeting(2020) 등</p>
     </div>
   </section>
