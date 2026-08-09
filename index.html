@@ -1,0 +1,678 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>배상경 (Sangkyung Bae) — 과학기술정책 박사 · R&D 전략 전문가</title>
+<meta name="description" content="배상경(Sangkyung Bae)의 개인 소개 페이지. 과학기술정책 박사이자 ETRI 글로벌연구협력센터장으로서 R&D 전략, 기술사업화, 조직 내 다양성·형평성 연구 경력을 소개합니다.">
+<style>
+  :root {
+    --navy-900: #0a1930;
+    --navy-800: #0f2340;
+    --navy-700: #16305a;
+    --navy-600: #1f3d6e;
+    --navy-500: #2c4f8c;
+    --accent: #4f7cff;
+    --accent-light: #7ca0ff;
+    --text-primary: #e8edf7;
+    --text-secondary: #a9b8d4;
+    --text-muted: #7688aa;
+    --border: rgba(255,255,255,0.2);
+    --card-bg: rgba(255,255,255,0.19);
+    --max-width: 960px;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans KR", "Pretendard", Roboto, Arial, sans-serif;
+    background: linear-gradient(180deg, var(--navy-900) 0%, #081428 100%);
+    color: var(--text-primary);
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  a { color: var(--accent-light); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+
+  .container {
+    max-width: var(--max-width);
+    margin: 0 auto;
+    padding: 0 24px;
+  }
+
+  /* Header / Nav */
+  header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: rgba(10, 25, 48, 0.85);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--border);
+  }
+
+  nav.container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 64px;
+  }
+
+  .logo {
+    font-weight: 700;
+    font-size: 1.05rem;
+    letter-spacing: 0.02em;
+    color: var(--text-primary);
+  }
+
+  .nav-links {
+    display: flex;
+    gap: 28px;
+    list-style: none;
+  }
+
+  .nav-links a {
+    color: var(--text-secondary);
+    font-size: 0.92rem;
+    font-weight: 500;
+    text-decoration: none;
+    transition: color 0.2s;
+  }
+
+  .nav-links a:hover { color: var(--text-primary); }
+
+  .nav-toggle {
+    display: none;
+    flex-direction: column;
+    gap: 5px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 8px;
+  }
+
+  .nav-toggle span {
+    width: 22px;
+    height: 2px;
+    background: var(--text-primary);
+    display: block;
+  }
+
+  /* Hero */
+  .hero {
+    padding: 96px 0 80px;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .eyebrow {
+    display: inline-block;
+    font-size: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--accent-light);
+    background: rgba(79, 124, 255, 0.1);
+    border: 1px solid rgba(79, 124, 255, 0.25);
+    padding: 6px 14px;
+    border-radius: 999px;
+    margin-bottom: 24px;
+  }
+
+  .hero h1 {
+    font-size: clamp(2.1rem, 5vw, 3.4rem);
+    font-weight: 800;
+    line-height: 1.2;
+    letter-spacing: -0.02em;
+    margin-bottom: 16px;
+  }
+
+  .hero h1 .highlight {
+    color: var(--accent-light);
+  }
+
+  .hero .subtitle {
+    font-size: 1.15rem;
+    color: var(--text-secondary);
+    max-width: 620px;
+    margin-bottom: 32px;
+  }
+
+  .hero .affiliation {
+    font-size: 0.98rem;
+    color: var(--text-muted);
+    margin-bottom: 36px;
+  }
+
+  .hero .affiliation strong {
+    color: var(--text-secondary);
+    font-weight: 600;
+  }
+
+  .btn-group {
+    display: flex;
+    gap: 14px;
+    flex-wrap: wrap;
+  }
+
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 12px 24px;
+    border-radius: 8px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    text-decoration: none;
+    transition: all 0.2s;
+    border: 1px solid transparent;
+  }
+
+  .btn-primary {
+    background: var(--accent);
+    color: #fff;
+  }
+
+  .btn-primary:hover {
+    background: var(--accent-light);
+    text-decoration: none;
+    transform: translateY(-1px);
+  }
+
+  .btn-secondary {
+    background: transparent;
+    border-color: var(--border);
+    color: var(--text-primary);
+  }
+
+  .btn-secondary:hover {
+    border-color: var(--accent);
+    text-decoration: none;
+  }
+
+  /* Section generic */
+  section {
+    padding: 72px 0;
+    border-bottom: 1px solid var(--border);
+  }
+
+  section:last-of-type { border-bottom: none; }
+
+  .section-header {
+    margin-bottom: 40px;
+  }
+
+  .section-label {
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--accent-light);
+    margin-bottom: 10px;
+  }
+
+  .section-header h2 {
+    font-size: clamp(1.5rem, 3vw, 2rem);
+    font-weight: 700;
+    letter-spacing: -0.01em;
+  }
+
+  /* About */
+  .about-grid {
+    display: grid;
+    grid-template-columns: 1.3fr 1fr;
+    gap: 48px;
+  }
+
+  .about-text p {
+    color: var(--text-secondary);
+    margin-bottom: 16px;
+    font-size: 1.02rem;
+  }
+
+  .skills-box h3 {
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: var(--text-muted);
+    margin-bottom: 16px;
+  }
+
+  .skills-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .skill-tag {
+    background: var(--card-bg);
+    border: 1px solid var(--border);
+    color: var(--text-secondary);
+    font-size: 0.85rem;
+    font-weight: 500;
+    padding: 7px 14px;
+    border-radius: 6px;
+  }
+
+  /* Experience */
+  .timeline-item {
+    display: grid;
+    grid-template-columns: 200px 1fr;
+    gap: 32px;
+    padding: 28px 0;
+    border-top: 1px solid var(--border);
+  }
+
+  .timeline-item:first-child { border-top: none; padding-top: 0; }
+
+  .timeline-date {
+    color: var(--text-muted);
+    font-size: 0.9rem;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+  }
+
+  .timeline-content h3 {
+    font-size: 1.1rem;
+    font-weight: 700;
+    margin-bottom: 4px;
+  }
+
+  .timeline-content .org {
+    color: var(--accent-light);
+    font-size: 0.95rem;
+    font-weight: 600;
+    margin-bottom: 10px;
+  }
+
+  .timeline-content ul {
+    color: var(--text-secondary);
+    font-size: 0.95rem;
+    padding-left: 18px;
+  }
+
+  .timeline-content li { margin-bottom: 4px; }
+
+  /* Projects */
+  .project-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 24px;
+  }
+
+  .project-card {
+    background: var(--card-bg);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 28px;
+    transition: border-color 0.2s, transform 0.2s;
+  }
+
+  .project-card:hover {
+    border-color: rgba(79, 124, 255, 0.4);
+    transform: translateY(-2px);
+  }
+
+  .project-card .project-tag {
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--accent-light);
+    margin-bottom: 12px;
+  }
+
+  .project-card h3 {
+    font-size: 1.15rem;
+    font-weight: 700;
+    margin-bottom: 10px;
+  }
+
+  .project-card p {
+    color: var(--text-secondary);
+    font-size: 0.94rem;
+    margin-bottom: 18px;
+  }
+
+  .project-stack {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 16px;
+  }
+
+  .project-stack span {
+    font-size: 0.78rem;
+    color: var(--text-muted);
+    background: rgba(255,255,255,0.04);
+    padding: 4px 10px;
+    border-radius: 5px;
+  }
+
+  .project-link {
+    font-size: 0.88rem;
+    font-weight: 600;
+  }
+
+  /* Contact */
+  .contact-box {
+    background: var(--card-bg);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 48px;
+    text-align: center;
+  }
+
+  .contact-box p {
+    color: var(--text-secondary);
+    max-width: 480px;
+    margin: 0 auto 28px;
+  }
+
+  .contact-links {
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+
+  .contact-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: var(--navy-500);
+    border: 1px solid var(--border);
+    padding: 12px 20px;
+    border-radius: 8px;
+    font-size: 0.92rem;
+    font-weight: 600;
+    color: var(--text-primary);
+  }
+
+  .contact-item:hover {
+    border-color: var(--accent);
+    text-decoration: none;
+  }
+
+  /* Footer */
+  footer {
+    padding: 32px 0;
+    text-align: center;
+    color: var(--text-muted);
+    font-size: 0.85rem;
+  }
+
+  /* Responsive */
+  @media (max-width: 768px) {
+    .nav-links {
+      position: fixed;
+      top: 64px;
+      left: 0;
+      right: 0;
+      background: var(--navy-900);
+      border-bottom: 1px solid var(--border);
+      flex-direction: column;
+      gap: 0;
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.25s ease;
+    }
+    .nav-links.open {
+      max-height: 300px;
+    }
+    .nav-links li { width: 100%; }
+    .nav-links a {
+      display: block;
+      padding: 16px 24px;
+      border-top: 1px solid var(--border);
+    }
+    .nav-toggle { display: flex; }
+
+    .hero { padding: 56px 0 48px; }
+    section { padding: 48px 0; }
+
+    .about-grid { grid-template-columns: 1fr; gap: 32px; }
+
+    .timeline-item {
+      grid-template-columns: 1fr;
+      gap: 8px;
+    }
+
+    .contact-box { padding: 32px 20px; }
+  }
+
+  @media (max-width: 480px) {
+    .container { padding: 0 18px; }
+    .btn-group { flex-direction: column; }
+    .btn { justify-content: center; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <nav class="container">
+    <div class="logo">배상경 · Sangkyung Bae</div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about">소개</a></li>
+      <li><a href="#experience">경력</a></li>
+      <li><a href="#education">학력</a></li>
+      <li><a href="#research">연구 및 성과</a></li>
+      <li><a href="#contact">연락처</a></li>
+    </ul>
+    <button class="nav-toggle" id="navToggle" aria-label="메뉴 열기">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+</header>
+
+<main>
+  <!-- Hero -->
+  <section class="hero container">
+    <span class="eyebrow">Science &amp; Technology Policy Ph.D. · R&amp;D Management</span>
+    <h1>안녕하세요, <span class="highlight">배상경</span>입니다</h1>
+    <p class="subtitle">과학기술정책 박사로서 R&amp;D 전략, 기술사업화, 글로벌 연구협력을 다뤄온 정책·조직 전문가입니다. 조직 내 연령차별(ageism)과 인력정책 연구를 바탕으로 데이터에 근거한 의사결정을 지향합니다.</p>
+    <p class="affiliation"><strong>현재 소속:</strong> 한국전자통신연구원(ETRI) · 글로벌연구협력센터장 (2026.07 – 현재)</p>
+    <div class="btn-group">
+      <a href="#contact" class="btn btn-primary">연락하기</a>
+      <a href="#research" class="btn btn-secondary">연구 성과 보기</a>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="container">
+    <div class="section-header">
+      <div class="section-label">About</div>
+      <h2>소개</h2>
+    </div>
+    <div class="about-grid">
+      <div class="about-text">
+        <p>2011년 한국전자통신연구원(ETRI)에 입사한 이래 인사전략실, 인사관리실, 기술이전관리실을 거치며 조직 운영과 기술사업화 전반을 다뤄왔습니다. 이 과정에서 조직 내 인력 정책과 형평성 문제에 대한 학문적 관심이 깊어져, KAIST 과학기술정책대학원에서 박사학위를 취득했습니다.</p>
+        <p>박사학위 논문 "Ageism in the Workplace: A Focus on the Software Industry"를 비롯해 직장 내 연령차별과 성차별의 상관관계, 세대 간 조직문화 등을 주제로 SSCI급 국제학술지에 다수의 논문을 게재했습니다. 정량·정성 혼합연구방법론과 네트워크 분석을 바탕으로 조직과 인재 문제를 데이터로 풀어내는 것이 강점입니다.</p>
+        <p>2026년 7월부터 ETRI 글로벌연구협력센터장을 맡아 국제 연구협력 전략을 이끌고 있으며, 연구 역량과 현장 조직관리 경험을 함께 활용할 수 있는 R&amp;D 전략·정책 분야의 다음 역할을 찾고 있습니다.</p>
+      </div>
+      <div class="skills-box">
+        <h3>핵심 역량</h3>
+        <div class="skills-list">
+          <span class="skill-tag">R&amp;D 전략 기획</span>
+          <span class="skill-tag">기술사업화</span>
+          <span class="skill-tag">글로벌 연구협력</span>
+          <span class="skill-tag">인력정책 · HR전략</span>
+          <span class="skill-tag">조직 내 다양성 연구</span>
+          <span class="skill-tag">AI 연구윤리</span>
+          <span class="skill-tag">혼합연구방법론</span>
+          <span class="skill-tag">네트워크 분석</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience -->
+  <section id="experience" class="container">
+    <div class="section-header">
+      <div class="section-label">Experience</div>
+      <h2>경력</h2>
+    </div>
+
+    <div class="timeline-item">
+      <div class="timeline-date">2026.07 — 현재</div>
+      <div class="timeline-content">
+        <h3>센터장 (Director)</h3>
+        <div class="org">글로벌연구협력센터 · 한국전자통신연구원(ETRI)</div>
+        <ul>
+          <li>글로벌 연구협력 전략 수립 및 국제 파트너십 총괄</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="timeline-item">
+      <div class="timeline-date">2011 — 2026.07</div>
+      <div class="timeline-content">
+        <h3>수석행정원 (Senior Administrator)</h3>
+        <div class="org">기술이전관리실, 기술사업화본부 · 한국전자통신연구원(ETRI)</div>
+        <ul>
+          <li>기술이전 및 기술사업화 업무 총괄</li>
+          <li>이전 근무: 인사전략실(Human Resource Strategy Section), 인사관리실(Human Resource Management Section)</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="timeline-item">
+      <div class="timeline-date">2010 — 2011</div>
+      <div class="timeline-content">
+        <h3>Assistant Manager</h3>
+        <div class="org">Trade Division, 주한독일상공회의소(KGCCI)</div>
+        <ul>
+          <li>한-독 기업 간 무역 및 통상 지원 업무 수행</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Education -->
+  <section id="education" class="container">
+    <div class="section-header">
+      <div class="section-label">Education</div>
+      <h2>학력</h2>
+    </div>
+
+    <div class="timeline-item">
+      <div class="timeline-date">2017 — 2022</div>
+      <div class="timeline-content">
+        <h3>과학기술정책학 박사 (Ph.D.)</h3>
+        <div class="org">KAIST (한국과학기술원)</div>
+        <ul>
+          <li>학위논문: Ageism in the Workplace: A Focus on the Software Industry</li>
+          <li>지도교수: Moon Choi</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="timeline-item">
+      <div class="timeline-date">2014 — 2016</div>
+      <div class="timeline-content">
+        <h3>기술경영학 석사 (M.A.)</h3>
+        <div class="org">KAIST (한국과학기술원)</div>
+        <ul>
+          <li>학위논문: Analysis of national support using industry value chain and national R&amp;D projects — a case study on national support for LCD industry in Korea</li>
+          <li>지도교수: Karpsoo Kim</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="timeline-item">
+      <div class="timeline-date">2006 — 2010</div>
+      <div class="timeline-content">
+        <h3>경영학·영어영문학 학사 (B.A.)</h3>
+        <div class="org">성균관대학교</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Research & Publications -->
+  <section id="research" class="container">
+    <div class="section-header">
+      <div class="section-label">Research &amp; Publications</div>
+      <h2>연구 및 성과</h2>
+    </div>
+    <div class="project-grid">
+      <div class="project-card">
+        <div class="project-tag">Peer-Reviewed Journal · SSCI</div>
+        <h3>Intertwined-isms: Ageism and Sexism in the Workplace</h3>
+        <p>직장 및 비업무 맥락에서 연령차별과 성차별 간의 관계를 탐구한 연구. Bae, S. &amp; Choi, M. (2023). <em>Frontiers in Psychology</em>, 14.</p>
+        <div class="project-stack">
+          <span>Ageism</span>
+          <span>Sexism</span>
+          <span>Workplace Discrimination</span>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-tag">Peer-Reviewed Journal · SSCI</div>
+        <h3>Age and Workplace Ageism: A Systematic Review and Meta-Analysis</h3>
+        <p>연령과 직장 내 연령차별 태도 간 관계에 대한 체계적 문헌고찰 및 메타분석. Bae, S. &amp; Choi, M. (2023). <em>Journal of Gerontological Social Work</em>, 66(6), 724–738.</p>
+        <div class="project-stack">
+          <span>Meta-Analysis</span>
+          <span>Systematic Review</span>
+          <span>Gerontology</span>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-tag">Peer-Reviewed Journal · SCIE</div>
+        <h3>Mobile Device vs. Paper as Effective Survey Tools</h3>
+        <p>모바일 기기와 종이 설문의 효과성을 비교분석한 공동 제1저자 연구. Kim, K.J.*, Bae, S.* &amp; Park, E. (2017). <em>Universal Access in the Information Society</em>, 16(4), 997–1002.</p>
+        <div class="project-stack">
+          <span>Survey Methodology</span>
+          <span>Mixed Methods</span>
+          <span>Co-first author</span>
+        </div>
+      </div>
+    </div>
+
+    <div style="margin-top:32px; color: var(--text-secondary); font-size: 0.95rem;">
+      <p style="margin-bottom:8px;"><strong style="color: var(--text-primary);">학술 활동</strong> · 한국노년학회 편집부 분과위원 (2025–현재)</p>
+      <p>국내외 학술대회 발표 다수 — 한국정책학회 하계학술대회(2021), 한국정보사회학회 하반기 정기학술대회(2020), Gerontological Society of America 75th Annual Scientific Meeting(2020) 등</p>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="container">
+    <div class="section-header">
+      <div class="section-label">Contact</div>
+      <h2>연락처</h2>
+    </div>
+    <div class="contact-box">
+      <p>새로운 기회나 협업 제안은 언제나 환영합니다. 아래 연락처로 편하게 연락 주세요.</p>
+      <div class="contact-links">
+        <a href="mailto:green43@etri.re.kr" class="contact-item">✉ green43@etri.re.kr</a>
+        <a href="tel:+821032624086" class="contact-item">☎ +82-10-3262-4086</a>
+      </div>
+      <p style="margin-top: 24px; margin-bottom: 0; font-size: 0.85rem; color: var(--text-muted);">한국전자통신연구원(ETRI) · 대전광역시 유성구 가정로 218</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container">
+    &copy; <span id="year"></span> Sangkyung Bae (배상경). All rights reserved.
+  </div>
+</footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  const navToggle = document.getElementById('navToggle');
+  const navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', () => {
+    navLinks.classList.toggle('open');
+  });
+  navLinks.querySelectorAll('a').forEach(link => {
+    link.addEventListener('click', () => navLinks.classList.remove('open'));
+  });
+</script>
+
+</body>
+</html>
